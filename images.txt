@@ -7,4 +7,6 @@
 # kindest/node:v1.32.0
 
 # docker.io/istio/proxyv2:1.28.1
-ghcr.io/llm-d/llm-d-inference-scheduler:v0.5.0
+# ghcr.io/llm-d/llm-d-inference-scheduler:v0.5.0
+
+docker.io/mellanox/cuda-perftest:latest
